@@ -1,0 +1,31 @@
+.moncard{
+    width: 400px;
+    max-width: 100%;
+}
+.moni{
+    font-size: 3rem;
+}
+body{
+ padding-top: 56px;
+ background-color: #f4f6f9;
+}
+#sidebar{
+    position: fixed;
+    top: 56px;
+    bottom: 0;
+    width: 220px;
+    border-right: 1px solid #dee2e6;
+    left: 0;
+    background-color: white;
+    padding: 1rem;
+}
+#app{
+   margin-left: 220px;
+   padding: 1.5rem;
+}
+.nav-link{
+    color: #495057;
+}
+#select-langue{
+    width: 80px;
+}

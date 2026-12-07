@@ -1,0 +1,733 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "nom": "Bug",
+      "description": "Dysfonctionnement d'une fonctionnalité",
+      "couleur": "#dc3545",
+      "sla": 24
+    },
+    {
+      "id": 2,
+      "nom": "Évolution",
+      "description": "Demande de nouvelle fonctionnalité",
+      "couleur": "#0d6efd",
+      "sla": 120
+    },
+    {
+      "id": 3,
+      "nom": "Question",
+      "description": "Demande d'information ou d'aide",
+      "couleur": "#6c757d",
+      "sla": 48
+    },
+    {
+      "id": 4,
+      "nom": "Sécurité",
+      "description": "Faille ou accès suspect",
+      "couleur": "#6f42c1",
+      "sla": 8
+    },
+    {
+      "id": 5,
+      "nom": "Performance",
+      "description": "Lenteur ou surcharge",
+      "couleur": "#fd7e14",
+      "sla": 72
+    }
+  ],
+  "projets": [
+    {
+      "id": 1,
+      "nom": "Site e-commerce",
+      "description": "Boutique en ligne et paiement",
+      "client": "Atlas Retail",
+      "statut": "actif",
+      "dateDebut": "2026-03-01"
+    },
+    {
+      "id": 2,
+      "nom": "Application bancaire",
+      "description": "App mobile de gestion de comptes",
+      "client": "Banque Al Amal",
+      "statut": "actif",
+      "dateDebut": "2026-01-15"
+    },
+    {
+      "id": 3,
+      "nom": "Portail RH",
+      "description": "Gestion des congés et des fiches de paie",
+      "client": "Groupe Horizon",
+      "statut": "actif",
+      "dateDebut": "2025-11-10"
+    },
+    {
+      "id": 4,
+      "nom": "Plateforme e-learning",
+      "description": "Cours en ligne et examens",
+      "client": "Institut Nour",
+      "statut": "actif",
+      "dateDebut": "2026-05-20"
+    },
+    {
+      "id": 5,
+      "nom": "Ancien intranet",
+      "description": "Intranet remplacé par le portail RH",
+      "client": "Groupe Horizon",
+      "statut": "archive",
+      "dateDebut": "2024-02-01"
+    }
+  ],
+  "agents": [
+    {
+      "id": 1,
+      "nom": "Alaoui",
+      "prenom": "Sara",
+      "email": "sara.alaoui@app.com",
+      "equipe": "support",
+      "disponible": true,
+      "dateEmbauche": "2024-09-15"
+    },
+    {
+      "id": 2,
+      "nom": "Benali",
+      "prenom": "Youssef",
+      "email": "youssef.benali@app.com",
+      "equipe": "dev",
+      "disponible": true,
+      "dateEmbauche": "2023-02-01"
+    },
+    {
+      "id": 3,
+      "nom": "Tazi",
+      "prenom": "Imane",
+      "email": "imane.tazi@app.com",
+      "equipe": "dev",
+      "disponible": false,
+      "dateEmbauche": "2025-01-06"
+    },
+    {
+      "id": 4,
+      "nom": "El Idrissi",
+      "prenom": "Omar",
+      "email": "omar.elidrissi@app.com",
+      "equipe": "reseau",
+      "disponible": true,
+      "dateEmbauche": "2022-06-20"
+    },
+    {
+      "id": 5,
+      "nom": "Mansouri",
+      "prenom": "Khadija",
+      "email": "khadija.mansouri@app.com",
+      "equipe": "support",
+      "disponible": true,
+      "dateEmbauche": "2025-09-01"
+    },
+    {
+      "id": 6,
+      "nom": "Chraibi",
+      "prenom": "Hamza",
+      "email": "hamza.chraibi@app.com",
+      "equipe": "reseau",
+      "disponible": false,
+      "dateEmbauche": "2024-03-11"
+    }
+  ],
+  "tickets": [
+    {
+      "id": 1,
+      "titre": "Erreur au paiement par carte",
+      "description": "Le paiement échoue avec une carte Visa",
+      "statut": "resolu",
+      "priorite": "moyenne",
+      "projetId": 1,
+      "agentId": 5,
+      "categorieId": 1,
+      "dateCreation": "2026-06-02T13:15:00",
+      "dateResolution": "2026-06-11T09:15:00"
+    },
+    {
+      "id": 2,
+      "titre": "Panier vidé après connexion",
+      "description": "Les articles disparaissent quand le client se connecte",
+      "statut": "ferme",
+      "priorite": "moyenne",
+      "projetId": 1,
+      "agentId": 1,
+      "categorieId": 1,
+      "dateCreation": "2026-06-07T09:30:00",
+      "dateResolution": "2026-06-09T17:30:00"
+    },
+    {
+      "id": 3,
+      "titre": "Ajouter le paiement à la livraison",
+      "description": "Le client souhaite proposer le paiement cash",
+      "statut": "resolu",
+      "priorite": "moyenne",
+      "projetId": 1,
+      "agentId": 4,
+      "categorieId": 2,
+      "dateCreation": "2026-06-12T09:45:00",
+      "dateResolution": "2026-06-18T08:45:00"
+    },
+    {
+      "id": 4,
+      "titre": "Page produit très lente",
+      "description": "Plus de 6 secondes de chargement",
+      "statut": "ferme",
+      "priorite": "critique",
+      "projetId": 1,
+      "agentId": 1,
+      "categorieId": 5,
+      "dateCreation": "2026-06-17T08:00:00",
+      "dateResolution": "2026-06-23T15:00:00"
+    },
+    {
+      "id": 5,
+      "titre": "Comment exporter les commandes ?",
+      "description": "Le client ne trouve pas l'export Excel",
+      "statut": "resolu",
+      "priorite": "basse",
+      "projetId": 1,
+      "agentId": 2,
+      "categorieId": 3,
+      "dateCreation": "2026-06-23T17:45:00",
+      "dateResolution": "2026-06-29T17:45:00"
+    },
+    {
+      "id": 6,
+      "titre": "Tentatives de connexion suspectes",
+      "description": "Plusieurs échecs depuis la même IP",
+      "statut": "resolu",
+      "priorite": "critique",
+      "projetId": 1,
+      "agentId": 5,
+      "categorieId": 4,
+      "dateCreation": "2026-06-28T12:45:00",
+      "dateResolution": "2026-07-01T20:45:00"
+    },
+    {
+      "id": 7,
+      "titre": "Images produits non affichées",
+      "description": "Les images ne chargent pas sur mobile",
+      "statut": "ferme",
+      "priorite": "moyenne",
+      "projetId": 1,
+      "agentId": 1,
+      "categorieId": 1,
+      "dateCreation": "2026-07-03T10:00:00",
+      "dateResolution": "2026-07-07T11:00:00"
+    },
+    {
+      "id": 8,
+      "titre": "Solde incorrect après virement",
+      "description": "Le solde ne se met pas à jour",
+      "statut": "ferme",
+      "priorite": "moyenne",
+      "projetId": 2,
+      "agentId": 6,
+      "categorieId": 1,
+      "dateCreation": "2026-07-09T16:00:00",
+      "dateResolution": "2026-07-15T01:00:00"
+    },
+    {
+      "id": 9,
+      "titre": "Notification push absente",
+      "description": "Aucune notification après un virement",
+      "statut": "ferme",
+      "priorite": "haute",
+      "projetId": 2,
+      "agentId": 4,
+      "categorieId": 1,
+      "dateCreation": "2026-07-14T16:45:00",
+      "dateResolution": "2026-07-24T14:45:00"
+    },
+    {
+      "id": 10,
+      "titre": "Ajouter l'authentification biométrique",
+      "description": "Connexion par empreinte digitale",
+      "statut": "resolu",
+      "priorite": "moyenne",
+      "projetId": 2,
+      "agentId": 2,
+      "categorieId": 2,
+      "dateCreation": "2026-07-19T13:30:00",
+      "dateResolution": "2026-07-27T22:30:00"
+    },
+    {
+      "id": 11,
+      "titre": "Application lente au démarrage",
+      "description": "Écran blanc pendant 5 secondes",
+      "statut": "ferme",
+      "priorite": "moyenne",
+      "projetId": 2,
+      "agentId": 4,
+      "categorieId": 5,
+      "dateCreation": "2026-07-24T09:30:00",
+      "dateResolution": "2026-08-01T05:30:00"
+    },
+    {
+      "id": 12,
+      "titre": "Session non expirée",
+      "description": "La session reste active après 1 heure",
+      "statut": "ferme",
+      "priorite": "critique",
+      "projetId": 2,
+      "agentId": 3,
+      "categorieId": 4,
+      "dateCreation": "2026-07-30T12:00:00",
+      "dateResolution": "2026-08-07T15:00:00"
+    },
+    {
+      "id": 13,
+      "titre": "Question sur les plafonds de virement",
+      "description": "Où modifier le plafond journalier ?",
+      "statut": "ferme",
+      "priorite": "moyenne",
+      "projetId": 2,
+      "agentId": 5,
+      "categorieId": 3,
+      "dateCreation": "2026-08-04T10:45:00",
+      "dateResolution": "2026-08-05T07:45:00"
+    },
+    {
+      "id": 14,
+      "titre": "Crash sur Android 12",
+      "description": "L'application se ferme à l'ouverture",
+      "statut": "resolu",
+      "priorite": "moyenne",
+      "projetId": 2,
+      "agentId": 5,
+      "categorieId": 1,
+      "dateCreation": "2026-08-09T17:30:00",
+      "dateResolution": "2026-08-15T02:30:00"
+    },
+    {
+      "id": 15,
+      "titre": "Calcul des congés erroné",
+      "description": "Les jours fériés sont comptés",
+      "statut": "ferme",
+      "priorite": "haute",
+      "projetId": 3,
+      "agentId": 6,
+      "categorieId": 1,
+      "dateCreation": "2026-08-15T15:00:00",
+      "dateResolution": "2026-08-20T18:00:00"
+    },
+    {
+      "id": 16,
+      "titre": "Fiche de paie en PDF illisible",
+      "description": "Caractères arabes mal affichés",
+      "statut": "resolu",
+      "priorite": "haute",
+      "projetId": 3,
+      "agentId": 6,
+      "categorieId": 1,
+      "dateCreation": "2026-08-20T09:00:00",
+      "dateResolution": "2026-08-26T14:00:00"
+    },
+    {
+      "id": 17,
+      "titre": "Ajouter la validation par le manager",
+      "description": "Circuit de validation des congés",
+      "statut": "ouvert",
+      "priorite": "haute",
+      "projetId": 3,
+      "agentId": 3,
+      "categorieId": 2,
+      "dateCreation": "2026-08-25T15:30:00",
+      "dateResolution": null
+    },
+    {
+      "id": 18,
+      "titre": "Mot de passe oublié inopérant",
+      "description": "L'email de réinitialisation n'arrive pas",
+      "statut": "en_cours",
+      "priorite": "moyenne",
+      "projetId": 3,
+      "agentId": 4,
+      "categorieId": 1,
+      "dateCreation": "2026-08-30T08:45:00",
+      "dateResolution": null
+    },
+    {
+      "id": 19,
+      "titre": "Accès aux fiches des autres employés",
+      "description": "Un employé voit les fiches de ses collègues",
+      "statut": "resolu",
+      "priorite": "basse",
+      "projetId": 3,
+      "agentId": 4,
+      "categorieId": 4,
+      "dateCreation": "2026-09-05T08:15:00",
+      "dateResolution": "2026-09-09T14:15:00"
+    },
+    {
+      "id": 20,
+      "titre": "Comment importer les employés ?",
+      "description": "Import depuis un fichier CSV",
+      "statut": "en_cours",
+      "priorite": "moyenne",
+      "projetId": 3,
+      "agentId": 2,
+      "categorieId": 3,
+      "dateCreation": "2026-09-10T09:15:00",
+      "dateResolution": null
+    },
+    {
+      "id": 21,
+      "titre": "Lenteur du module de recherche",
+      "description": "Recherche d'employé très lente",
+      "statut": "ouvert",
+      "priorite": "haute",
+      "projetId": 3,
+      "agentId": 6,
+      "categorieId": 5,
+      "dateCreation": "2026-09-15T14:30:00",
+      "dateResolution": null
+    },
+    {
+      "id": 22,
+      "titre": "Vidéo de cours qui ne se lance pas",
+      "description": "Erreur de lecture sur Safari",
+      "statut": "resolu",
+      "priorite": "basse",
+      "projetId": 4,
+      "agentId": 6,
+      "categorieId": 1,
+      "dateCreation": "2026-09-21T14:15:00",
+      "dateResolution": "2026-09-24T03:15:00"
+    },
+    {
+      "id": 23,
+      "titre": "Ajouter un mode quiz chronométré",
+      "description": "Quiz avec limite de temps",
+      "statut": "en_cours",
+      "priorite": "moyenne",
+      "projetId": 4,
+      "agentId": 3,
+      "categorieId": 2,
+      "dateCreation": "2026-09-26T11:00:00",
+      "dateResolution": null
+    },
+    {
+      "id": 24,
+      "titre": "Notes d'examen non enregistrées",
+      "description": "Les réponses sont perdues à la soumission",
+      "statut": "en_cours",
+      "priorite": "basse",
+      "projetId": 4,
+      "agentId": 5,
+      "categorieId": 1,
+      "dateCreation": "2026-10-01T12:00:00",
+      "dateResolution": null
+    },
+    {
+      "id": 25,
+      "titre": "Serveur saturé pendant les examens",
+      "description": "Erreur 503 pendant les examens",
+      "statut": "en_cours",
+      "priorite": "critique",
+      "projetId": 4,
+      "agentId": 5,
+      "categorieId": 5,
+      "dateCreation": "2026-10-06T17:30:00",
+      "dateResolution": null
+    },
+    {
+      "id": 26,
+      "titre": "Comment ajouter un enseignant ?",
+      "description": "Création de compte enseignant",
+      "statut": "ouvert",
+      "priorite": "moyenne",
+      "projetId": 4,
+      "agentId": 6,
+      "categorieId": 3,
+      "dateCreation": "2026-10-12T17:00:00",
+      "dateResolution": null
+    },
+    {
+      "id": 27,
+      "titre": "Certificat SSL expiré",
+      "description": "Avertissement de sécurité dans le navigateur",
+      "statut": "resolu",
+      "priorite": "critique",
+      "projetId": 4,
+      "agentId": 6,
+      "categorieId": 4,
+      "dateCreation": "2026-10-17T16:45:00",
+      "dateResolution": "2026-10-22T21:45:00"
+    },
+    {
+      "id": 28,
+      "titre": "Ajouter un forum de discussion",
+      "description": "Espace d'échange entre étudiants",
+      "statut": "ouvert",
+      "priorite": "basse",
+      "projetId": 4,
+      "agentId": 4,
+      "categorieId": 2,
+      "dateCreation": "2026-10-22T14:00:00",
+      "dateResolution": null
+    },
+    {
+      "id": 29,
+      "titre": "Traduction arabe incomplète",
+      "description": "Certains menus restent en français",
+      "statut": "resolu",
+      "priorite": "moyenne",
+      "projetId": 4,
+      "agentId": 5,
+      "categorieId": 1,
+      "dateCreation": "2026-10-28T10:00:00",
+      "dateResolution": "2026-10-28T12:00:00"
+    },
+    {
+      "id": 30,
+      "titre": "Lien de partage public des cours",
+      "description": "Les cours privés sont accessibles par lien",
+      "statut": "resolu",
+      "priorite": "haute",
+      "projetId": 4,
+      "agentId": 5,
+      "categorieId": 4,
+      "dateCreation": "2026-11-02T10:00:00",
+      "dateResolution": "2026-11-04T17:00:00"
+    },
+    {
+      "id": 31,
+      "titre": "Export CSV des inscriptions",
+      "description": "Le client veut exporter les inscrits",
+      "statut": "resolu",
+      "priorite": "haute",
+      "projetId": 4,
+      "agentId": 3,
+      "categorieId": 2,
+      "dateCreation": "2026-11-07T14:15:00",
+      "dateResolution": "2026-11-14T02:15:00"
+    },
+    {
+      "id": 32,
+      "titre": "Erreur 500 sur le tableau de bord",
+      "description": "Le dashboard ne s'affiche plus",
+      "statut": "ouvert",
+      "priorite": "basse",
+      "projetId": 1,
+      "agentId": 4,
+      "categorieId": 1,
+      "dateCreation": "2026-11-12T15:00:00",
+      "dateResolution": null
+    },
+    {
+      "id": 33,
+      "titre": "Lenteur de la base de données",
+      "description": "Requêtes de plus de 3 secondes",
+      "statut": "ouvert",
+      "priorite": "moyenne",
+      "projetId": 2,
+      "agentId": 6,
+      "categorieId": 5,
+      "dateCreation": "2026-11-18T15:45:00",
+      "dateResolution": null
+    },
+    {
+      "id": 34,
+      "titre": "Ajouter le mode sombre",
+      "description": "Demande des utilisateurs",
+      "statut": "en_cours",
+      "priorite": "moyenne",
+      "projetId": 2,
+      "agentId": 5,
+      "categorieId": 2,
+      "dateCreation": "2026-11-23T13:30:00",
+      "dateResolution": null
+    },
+    {
+      "id": 35,
+      "titre": "Question sur la facturation",
+      "description": "Le client demande le détail de la facture",
+      "statut": "en_cours",
+      "priorite": "critique",
+      "projetId": 1,
+      "agentId": 2,
+      "categorieId": 3,
+      "dateCreation": "2026-11-28T08:15:00",
+      "dateResolution": null
+    },
+    {
+      "id": 36,
+      "titre": "Bouton valider inactif sur mobile",
+      "description": "Le bouton ne réagit pas sur iPhone",
+      "statut": "ouvert",
+      "priorite": "haute",
+      "projetId": 3,
+      "agentId": 6,
+      "categorieId": 1,
+      "dateCreation": "2026-12-04T16:00:00",
+      "dateResolution": null
+    }
+  ],
+  "commentaires": [
+    {
+      "id": 1,
+      "ticketId": 6,
+      "auteur": "Khadija Mansouri",
+      "contenu": "Correctif déployé, merci de vérifier",
+      "type": "public",
+      "date": "2026-06-28T17:45:00"
+    },
+    {
+      "id": 2,
+      "ticketId": 7,
+      "auteur": "Sara Alaoui",
+      "contenu": "Cause identifiée : cache du navigateur",
+      "type": "interne",
+      "date": "2026-07-03T13:00:00"
+    },
+    {
+      "id": 3,
+      "ticketId": 8,
+      "auteur": "Hamza Chraibi",
+      "contenu": "Je regarde les logs du serveur",
+      "type": "interne",
+      "date": "2026-07-09T17:00:00"
+    },
+    {
+      "id": 4,
+      "ticketId": 11,
+      "auteur": "Omar El Idrissi",
+      "contenu": "Le client confirme que tout fonctionne",
+      "type": "interne",
+      "date": "2026-07-24T13:30:00"
+    },
+    {
+      "id": 5,
+      "ticketId": 12,
+      "auteur": "Imane Tazi",
+      "contenu": "Le client confirme que tout fonctionne",
+      "type": "interne",
+      "date": "2026-07-30T14:00:00"
+    },
+    {
+      "id": 6,
+      "ticketId": 13,
+      "auteur": "Khadija Mansouri",
+      "contenu": "Ticket transmis à l'équipe dev",
+      "type": "interne",
+      "date": "2026-08-04T13:45:00"
+    },
+    {
+      "id": 7,
+      "ticketId": 17,
+      "auteur": "Imane Tazi",
+      "contenu": "Cause identifiée : cache du navigateur",
+      "type": "interne",
+      "date": "2026-08-25T21:30:00"
+    },
+    {
+      "id": 8,
+      "ticketId": 18,
+      "auteur": "Omar El Idrissi",
+      "contenu": "Nous avons bien reçu votre demande",
+      "type": "public",
+      "date": "2026-08-30T11:45:00"
+    },
+    {
+      "id": 9,
+      "ticketId": 19,
+      "auteur": "Omar El Idrissi",
+      "contenu": "Pouvez-vous nous envoyer une capture d'écran ?",
+      "type": "public",
+      "date": "2026-09-05T10:15:00"
+    },
+    {
+      "id": 10,
+      "ticketId": 20,
+      "auteur": "Youssef Benali",
+      "contenu": "Pouvez-vous nous envoyer une capture d'écran ?",
+      "type": "public",
+      "date": "2026-09-10T11:15:00"
+    },
+    {
+      "id": 11,
+      "ticketId": 21,
+      "auteur": "Hamza Chraibi",
+      "contenu": "Cause identifiée : cache du navigateur",
+      "type": "interne",
+      "date": "2026-09-15T16:30:00"
+    },
+    {
+      "id": 12,
+      "ticketId": 22,
+      "auteur": "Hamza Chraibi",
+      "contenu": "Nous avons bien reçu votre demande",
+      "type": "public",
+      "date": "2026-09-21T16:15:00"
+    },
+    {
+      "id": 13,
+      "ticketId": 24,
+      "auteur": "Khadija Mansouri",
+      "contenu": "Cause identifiée : cache du navigateur",
+      "type": "interne",
+      "date": "2026-10-01T17:00:00"
+    },
+    {
+      "id": 14,
+      "ticketId": 25,
+      "auteur": "Khadija Mansouri",
+      "contenu": "Ticket transmis à l'équipe dev",
+      "type": "interne",
+      "date": "2026-10-06T18:30:00"
+    },
+    {
+      "id": 15,
+      "ticketId": 28,
+      "auteur": "Omar El Idrissi",
+      "contenu": "Cause identifiée : cache du navigateur",
+      "type": "interne",
+      "date": "2026-10-22T20:00:00"
+    },
+    {
+      "id": 16,
+      "ticketId": 29,
+      "auteur": "Khadija Mansouri",
+      "contenu": "Nous avons bien reçu votre demande",
+      "type": "public",
+      "date": "2026-10-28T16:00:00"
+    },
+    {
+      "id": 17,
+      "ticketId": 30,
+      "auteur": "Khadija Mansouri",
+      "contenu": "Pouvez-vous nous envoyer une capture d'écran ?",
+      "type": "public",
+      "date": "2026-11-02T16:00:00"
+    },
+    {
+      "id": 18,
+      "ticketId": 32,
+      "auteur": "Omar El Idrissi",
+      "contenu": "Pouvez-vous nous envoyer une capture d'écran ?",
+      "type": "public",
+      "date": "2026-11-12T19:00:00"
+    },
+    {
+      "id": 19,
+      "ticketId": 34,
+      "auteur": "Khadija Mansouri",
+      "contenu": "Correctif déployé, merci de vérifier",
+      "type": "public",
+      "date": "2026-11-23T17:30:00"
+    },
+    {
+      "id": 20,
+      "ticketId": 35,
+      "auteur": "Youssef Benali",
+      "contenu": "Problème reproduit en local",
+      "type": "interne",
+      "date": "2026-11-28T12:15:00"
+    }
+  ]
+}
